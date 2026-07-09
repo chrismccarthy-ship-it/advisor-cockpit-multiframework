@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Segment__c</fullName>
+    <label>Segment</label>
+    <type>Picklist</type>
+    <required>false</required>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Mass Affluent</fullName><default>false</default><label>Mass Affluent</label></value>
+            <value><fullName>HNW</fullName><default>false</default><label>HNW</label></value>
+            <value><fullName>UHNW</fullName><default>false</default><label>UHNW</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

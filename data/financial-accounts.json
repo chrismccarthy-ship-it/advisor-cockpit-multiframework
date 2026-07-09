@@ -1,0 +1,19 @@
+{
+  "records": [
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa1" }, "Name": "Whitfield Brokerage", "Account__c": "@acct_whitfield", "Type__c": "Brokerage", "Balance__c": 8200000, "YTD_Return__c": 11.40 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa2" }, "Name": "Whitfield Trust", "Account__c": "@acct_whitfield", "Type__c": "Trust", "Balance__c": 6300000, "YTD_Return__c": 6.10 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa3" }, "Name": "Arden Brokerage", "Account__c": "@acct_arden", "Type__c": "Brokerage", "Balance__c": 15000000, "YTD_Return__c": 18.90 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa4" }, "Name": "Arden IRA", "Account__c": "@acct_arden", "Type__c": "IRA", "Balance__c": 7800000, "YTD_Return__c": 9.20 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa5" }, "Name": "Calderon Trust", "Account__c": "@acct_calderon", "Type__c": "Trust", "Balance__c": 8600000, "YTD_Return__c": 4.50 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa6" }, "Name": "Beaumont Brokerage", "Account__c": "@acct_beaumont", "Type__c": "Brokerage", "Balance__c": 2600000, "YTD_Return__c": 12.70 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa7" }, "Name": "Beaumont 401k", "Account__c": "@acct_beaumont", "Type__c": "401k", "Balance__c": 1300000, "YTD_Return__c": 7.80 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa8" }, "Name": "Okafor IRA", "Account__c": "@acct_okafor", "Type__c": "IRA", "Balance__c": 2400000, "YTD_Return__c": 8.30 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa9" }, "Name": "Sato Brokerage", "Account__c": "@acct_sato", "Type__c": "Brokerage", "Balance__c": 5100000, "YTD_Return__c": 22.10 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa10" }, "Name": "Delgado 401k", "Account__c": "@acct_delgado", "Type__c": "401k", "Balance__c": 1350000, "YTD_Return__c": 6.90 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa11" }, "Name": "Pemberton IRA", "Account__c": "@acct_pemberton", "Type__c": "IRA", "Balance__c": 780000, "YTD_Return__c": 5.40 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa12" }, "Name": "Novak Brokerage", "Account__c": "@acct_novak", "Type__c": "Brokerage", "Balance__c": 7400000, "YTD_Return__c": 15.60 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa13" }, "Name": "Novak Trust", "Account__c": "@acct_novak", "Type__c": "Trust", "Balance__c": 3800000, "YTD_Return__c": 5.20 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa14" }, "Name": "Fairbanks Brokerage", "Account__c": "@acct_fairbanks", "Type__c": "Brokerage", "Balance__c": 28000000, "YTD_Return__c": 10.30 },
+    { "attributes": { "type": "Financial_Account__c", "referenceId": "fa15" }, "Name": "Fairbanks Trust", "Account__c": "@acct_fairbanks", "Type__c": "Trust", "Balance__c": 13000000, "YTD_Return__c": 3.90 }
+  ]
+}
